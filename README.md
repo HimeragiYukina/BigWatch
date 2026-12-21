@@ -4,23 +4,33 @@
 
 [Install](#installation) · [Controls](#five-pages-on-your-wrist) · [Customisation](#make-it-yours) · [History](#your-records) · [Build](#build-from-source)
 
+**Download** · [Nexus Mods](https://www.nexusmods.com/bigwalk/mods/65?tab=files) · [Thunderstore](https://thunderstore.io/c/big-walk/p/OolongLatte/BigWatch/) · [GitHub Releases](https://github.com/HimeragiYukina/BigWatch/releases/latest)
+
 ![Big Watch on a raised wrist in Big Walk](docs/images/en/00-Big-Watch.png)
 
 How far did you walk to get here? Hold **G** to raise your left wrist in *Big Walk*. Turn the mouse wheel to spin the crown, check the climb on this walk, or look back at yesterday's steps. Let go to lower your arm.
 
 ## Installation
 
-**[Download Big Watch 0.4.11 on Nexus Mods](https://www.nexusmods.com/bigwalk/mods/65?tab=files)** · Windows x64 · BepInEx 6 IL2CPP · Client-side
+Only the player wearing the watch needs to install it. Choose **one** method to avoid loading two copies. Tested on Windows x64 with Big Walk 1.6.0 and BepInExPack IL2CPP 6.0.755.
 
-Tested with Big Walk 1.6.0 and [BepInExPack IL2CPP](https://thunderstore.io/c/big-walk/p/BepInEx/BepInExPack_IL2CPP/) 6.0.755 on Windows x64. Only the player wearing the watch needs the mod.
+### With a mod manager
 
-1. Install BepInEx 6 for Unity IL2CPP x64. Start the game once with the loader, then quit.
-2. On Nexus Mods, choose **Manual download** under **Main files**.
-3. Extract `BigWatch-0.4.11-win-x64.zip` into the game folder or active mod profile, merging the `BepInEx` folders. The plugin belongs at `BepInEx/plugins/BigWatch/BigWatch.dll`.
-4. Start the game, join a room and hold **G** with your hands free. The first wake-up animation takes up to one second.
-5. Release **G** and press **F8** to open Big Watch Settings. Preview your changes and click **Apply**.
+1. Open Thunderstore Mod Manager or r2modman, select **Big Walk** and choose a profile.
+2. On the [BigWatch page](https://thunderstore.io/c/big-walk/p/OolongLatte/BigWatch/), click **Install with App**. Install **BigWatch** by **OolongLatte** together with its BepInEx dependency.
+3. Select **Start modded** in the manager, then try the controls below.
 
-GitHub's **Download ZIP** contains source code. To make the installable package yourself, see [Build from source](#build-from-source).
+### Manual installation
+
+1. In your Steam library, right-click **Big Walk** and choose **Manage → Browse local files**. Keep the folder containing `Big Walk.exe` open.
+2. If you already have BepInEx 6 IL2CPP, skip to step 3. Otherwise, click **Download** on [BepInExPack IL2CPP 6.0.755](https://thunderstore.io/c/big-walk/p/BepInEx/BepInExPack_IL2CPP/v/6.0.755/). Unzip it and copy everything **inside** `BepInExPack` next to `Big Walk.exe`. Start the game once and quit at the main menu.
+3. Get Big Watch from [Nexus Mods](https://www.nexusmods.com/bigwalk/mods/65?tab=files) under **Main files → Manual download** (choose **Slow download** if prompted), or download [BigWatch-0.4.11-win-x64.zip](https://github.com/HimeragiYukina/BigWatch/releases/download/v0.4.11/BigWatch-0.4.11-win-x64.zip) from GitHub. GitHub's **Code → Download ZIP** contains the [source code](#build-from-source).
+4. Extract the mod into the game folder and merge the `BepInEx` folders. Check that `BepInEx/plugins/BigWatch/BigWatch.dll` is there, then start the game from Steam.
+
+### Try the watch
+
+1. Join a room. With your hands free, hold **G** to raise your wrist. The first wake-up takes up to one second. Scroll to switch pages.
+2. Release **G** and press **F8** to open Big Watch Settings. Preview your changes and click **Apply**.
 
 ## While you explore
 
