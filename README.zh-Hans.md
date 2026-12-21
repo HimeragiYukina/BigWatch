@@ -2,6 +2,8 @@
 
 # Big Watch
 
+**[项目主页 · 在线试戴](https://himeragiyukina.github.io/#/mods/big-watch)**
+
 [安装](#安装) · [操作](#抬腕就能看的五个页面) · [外观](#调成你喜欢的样子) · [记录](#运动记录保存在本机) · [构建](#从源码构建)
 
 **下载** · [Nexus Mods](https://www.nexusmods.com/bigwalk/mods/65?tab=files) · [Thunderstore](https://thunderstore.io/c/big-walk/p/OolongLatte/BigWatch/) · [GitHub Releases](https://github.com/HimeragiYukina/BigWatch/releases/latest)

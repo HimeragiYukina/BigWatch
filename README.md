@@ -2,6 +2,8 @@
 
 # Big Watch
 
+**[Project Page · Interactive Demo](https://himeragiyukina.github.io/#/mods/big-watch)**
+
 [Install](#installation) · [Controls](#five-pages-on-your-wrist) · [Customisation](#make-it-yours) · [History](#your-records) · [Build](#build-from-source)
 
 **Download** · [Nexus Mods](https://www.nexusmods.com/bigwalk/mods/65?tab=files) · [Thunderstore](https://thunderstore.io/c/big-walk/p/OolongLatte/BigWatch/) · [GitHub Releases](https://github.com/HimeragiYukina/BigWatch/releases/latest)
