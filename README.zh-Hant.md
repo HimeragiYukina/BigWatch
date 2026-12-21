@@ -4,23 +4,33 @@
 
 [安裝](#安裝) · [操作](#抬腕就能看的五個頁面) · [外觀](#打造自己的手錶) · [紀錄](#運動紀錄儲存在本機) · [建置](#從原始碼建置)
 
+**下載** · [Nexus Mods](https://www.nexusmods.com/bigwalk/mods/65?tab=files) · [Thunderstore](https://thunderstore.io/c/big-walk/p/OolongLatte/BigWatch/) · [GitHub Releases](https://github.com/HimeragiYukina/BigWatch/releases/latest)
+
 ![Big Watch 運動手錶與遊戲中的錶面特寫](docs/images/zh-Hant/00-Big-Watch.png)
 
 一路走來，已經走了幾步？在《Big Walk》裡按住 **G** 抬起左手腕，捲動滑鼠滾輪，錶冠就會跟著轉。你可以看看這趟路爬升了多少，也能翻回昨天的運動紀錄。放開按鍵，手臂就會自然垂下。
 
 ## 安裝
 
-**[前往 Nexus Mods 下載 Big Watch 0.4.11](https://www.nexusmods.com/bigwalk/mods/65?tab=files)** · Windows x64 · BepInEx 6 IL2CPP · 僅在本機執行
+想戴錶的玩家自行安裝即可，隊友無須安裝。以下兩種方式請**擇一安裝**，以免重複載入。已在 Windows x64、《Big Walk》1.6.0 及 BepInExPack IL2CPP 6.0.755 上測試。
 
-已在 Windows x64、《Big Walk》1.6.0 及 [BepInExPack IL2CPP](https://thunderstore.io/c/big-walk/p/BepInEx/BepInExPack_IL2CPP/) 6.0.755 上測試。想戴錶的玩家自行安裝即可，隊友無須安裝。
+### 使用模組管理器安裝
 
-1. 安裝適用於 Unity IL2CPP x64 的 BepInEx 6，啟動一次遊戲後離開。
-2. 在 Nexus Mods 的 **Main files** 下方點選 **Manual download**（手動下載）。
-3. 將 `BigWatch-0.4.11-win-x64.zip` 解壓縮到遊戲目錄或目前使用的模組設定檔目錄，合併同名的 `BepInEx` 資料夾。確認外掛位於 `BepInEx/plugins/BigWatch/BigWatch.dll`。
-4. 重新啟動遊戲並進入房間，雙手空著時按住 **G**。第一次抬腕會播放最長一秒的開機動畫。
-5. 放開 **G**，按 **F8** 開啟「Big Watch 設定」，預覽變更後點選「套用」。
+1. 開啟 Thunderstore Mod Manager 或 r2modman，選取 **Big Walk**，再開啟或建立設定檔。
+2. 在 [BigWatch 頁面](https://thunderstore.io/c/big-walk/p/OolongLatte/BigWatch/)點選 **Install with App**，安裝 OolongLatte 發布的 BigWatch 和所需的 BepInEx。
+3. 在管理器中啟動含模組的遊戲（**Start modded**），再依照下方說明試戴。
 
-GitHub 的 **Download ZIP** 下載的是原始碼。如需自行製作安裝包，請參閱[從原始碼建置](#從原始碼建置)。
+### 手動安裝
+
+1. 在 Steam 收藏庫中以滑鼠右鍵點選 **Big Walk**，選擇「管理 → 瀏覽本機檔案」。找到遊戲資料夾中的 `Big Walk.exe`。
+2. 已安裝 BepInEx 6 IL2CPP 可跳到第 3 步。首次安裝請在 [BepInExPack IL2CPP 6.0.755](https://thunderstore.io/c/big-walk/p/BepInEx/BepInExPack_IL2CPP/v/6.0.755/) 頁面點選 **Download**。解壓縮後，將 `BepInExPack` **裡面的所有內容**複製到 `Big Walk.exe` 所在的資料夾。啟動一次遊戲，等主選單出現後離開遊戲。
+3. 在 [Nexus Mods](https://www.nexusmods.com/bigwalk/mods/65?tab=files) 的 **Main files** 下方點選 **Manual download**（若出現速度選項，可選 **Slow download**），或從 GitHub 直接下載 [BigWatch-0.4.11-win-x64.zip](https://github.com/HimeragiYukina/BigWatch/releases/download/v0.4.11/BigWatch-0.4.11-win-x64.zip)。GitHub 的 **Code → Download ZIP** 可下載[原始碼](#從原始碼建置)。
+4. 將模組壓縮檔解壓縮到遊戲目錄，合併同名的 `BepInEx` 資料夾。確認能找到 `BepInEx/plugins/BigWatch/BigWatch.dll`，再從 Steam 啟動遊戲。
+
+### 試戴手錶
+
+1. 進入房間，雙手空著時按住 **G** 抬腕。第一次抬腕會播放最長一秒的開機動畫。捲動滑鼠滾輪翻頁。
+2. 放開 **G**，按 **F8** 開啟「Big Watch 設定」，預覽變更後點選「套用」。
 
 ## 沿途紀錄
 
