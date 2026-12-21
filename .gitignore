@@ -1,0 +1,21 @@
+.local/
+bin/
+obj/
+dist/
+*.user
+.vs/
+.idea/
+.env
+.env.*
+*.dll
+*.pdb
+*.zip
+*.log
+*.cfg
+*.bak
+*.rgba
+history.json*
+*.csproj.user
+*.suo
+BepInEx/
+Big Walk_Data/

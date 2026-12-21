@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Version>0.4.11</Version>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <BepDir Condition="'$(BepDir)' == ''">$(MSBuildProjectDirectory)/.local/game/BepInEx</BepDir>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="src/*.cs" />
+    <Reference Include="$(BepDir)/interop/UnityEngine.UI.dll;$(BepDir)/interop/UnityEngine.UIModule.dll" Private="false"/>
+    <Reference Include="$(BepDir)/core/BepInEx.Core.dll;$(BepDir)/core/BepInEx.Unity.IL2CPP.dll;$(BepDir)/core/0Harmony.dll;$(BepDir)/core/Il2CppInterop.Runtime.dll;$(BepDir)/core/Il2CppInterop.Common.dll" Private="false"/>
+    <Reference Include="$(BepDir)/interop/Assembly-CSharp.dll;$(BepDir)/interop/Mirror.dll;$(BepDir)/interop/Il2Cppmscorlib.dll;$(BepDir)/interop/UnityEngine.CoreModule.dll;$(BepDir)/interop/UnityEngine.PhysicsModule.dll;$(BepDir)/interop/UnityEngine.InputLegacyModule.dll" Private="false"/>
+  </ItemGroup>
+</Project>
